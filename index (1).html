@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Afraa M portfolio</title>
+<meta name="claude:search" content="Portfolio website of Afraa M, a B.Tech IT fresher looking for software developer roles. Shows skills, three projects with GitHub links, education, certifications and contact details on a single scrolling page.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Source+Sans+3:wght@400;600&family=JetBrains+Mono:wght@400;600&display=swap">
+<style>
+body{margin:0}
+/* single column; hero pairs name with a Java class card */
+:root{--bg:#f3f5fb;--card:#ffffff;--fg:#141a33;--muted:#545d7c;--line:#d8ddec;--accent:#2f45d8;--on:#ffffff;--code:#141a33;--codefg:#e6e9f8;--key:#ffc266;--str:#8fe0c4}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d1122;--card:#151a31;--fg:#e8ebf8;--muted:#a3abc9;--line:#2a3254;--accent:#93a3ff;--on:#0d1122;--code:#070a16;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0d1122;--card:#151a31;--fg:#e8ebf8;--muted:#a3abc9;--line:#2a3254;--accent:#93a3ff;--on:#0d1122;--code:#070a16;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{background:var(--bg);color:var(--fg);font:17px/1.6 "Source Sans 3",system-ui,sans-serif}
+.wrap{max-width:960px;margin:auto;padding-block:20px 48px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.15;margin:0;text-wrap:balance}
+h1{font-size:clamp(2.8rem,9vw,4.8rem);font-weight:800}
+h2{font-size:1.7rem;margin-bottom:18px}
+h3{font-size:1.2rem}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+nav{display:flex;flex-wrap:wrap;gap:20px;font-weight:600}
+nav a{text-decoration:none}
+section{padding-top:56px}
+.hero{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:32px;align-items:center}
+.hero p{color:var(--muted);max-width:52ch}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{font:600 1rem "Source Sans 3",system-ui,sans-serif;padding:9px 18px;border-radius:6px;border:1.5px solid var(--accent);background:none;color:var(--accent);text-decoration:none;cursor:pointer}
+.btn.main{background:var(--accent);color:var(--on)}
+pre{background:var(--code);color:var(--codefg);font:13.5px/1.8 "JetBrains Mono",monospace;padding:22px;border-radius:10px;overflow-x:auto;margin:0;min-width:0}
+pre b{color:var(--key);font-weight:600}pre i{color:var(--str);font-style:normal}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:20px;display:flex;flex-direction:column;gap:10px}
+.card p{margin:0;color:var(--muted)}
+.stack{font:12.5px/1.6 "JetBrains Mono",monospace}
+.card a{font-weight:600}
+.card>a,.links{margin-top:auto}
+.links{display:flex;flex-wrap:wrap;gap:6px 18px}
+dl{margin:0;border-top:1px solid var(--line)}
+dl div{display:grid;grid-template-columns:minmax(110px,190px) 1fr;gap:16px;padding:12px 0;border-bottom:1px solid var(--line)}
+dt{font-weight:600}dd{margin:0;color:var(--muted);min-width:0}
+.mail{font-family:"JetBrains Mono",monospace;font-size:1rem;overflow-wrap:anywhere}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav aria-label="Sections"><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
+
+<section class="hero">
+  <div>
+    <h1>Afraa M</h1>
+    <p>B.Tech Information Technology graduate (2026) building web and mobile e-commerce apps. I'm looking for an entry-level Software Developer role and can join immediately.</p>
+    <div class="btns"><a class="btn main" href="#projects">See my projects</a><a class="btn" href="https://github.com/Afraa45">GitHub</a><a class="btn" href="https://linkedin.com/in/Afraa-M">LinkedIn</a></div>
+  </div>
+<pre aria-label="Profile summary written as a Java class"><b>class</b> Developer {
+  String name = <i>"Afraa M"</i>;
+  String degree = <i>"B.Tech IT"</i>;
+  <b>double</b> cgpa = <i>8.7</i>;
+  String city = <i>"Chennai"</i>;
+  String[] core = {<i>"Java"</i>,
+      <i>"SQL"</i>, <i>"JavaScript"</i>};
+  <b>boolean</b> available = <b>true</b>;
+}</pre>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="grid">
+    <article class="card"><h3>AquaPure</h3><p>Mobile e-commerce app for water purifiers with separate Customer and Dealer features, online payments and a web Admin Portal for products, orders, dealers and service requests.</p><p class="stack">React Native (Expo), Firebase Auth, Cloud Firestore, Razorpay</p><div class="links"><a href="https://aquapure-admin-gamma.vercel.app">Open AquaPure Admin Portal</a><a href="https://github.com/Afraa45/Aquapure">View AquaPure code</a></div></article>
+    <article class="card"><h3>OceanFresh</h3><p>Responsive fish e-commerce website with REST APIs, reusable components, full product CRUD, backend validation and error handling.</p><p class="stack">MongoDB, Express.js, React.js, Node.js, Vercel, Render</p><div class="links"><a href="https://oceanfresh-fish-ecommerce.vercel.app">Open OceanFresh live site</a><a href="https://github.com/Afraa45/oceanfresh-fish-ecommerce">View OceanFresh code</a></div></article>
+    <article class="card"><h3>Simon Memory Game</h3><p>Interactive memory game with level progression, built on event-driven logic and dynamic DOM updates.</p><p class="stack">HTML, CSS, JavaScript</p><a href="https://github.com/Afraa45/Simon-game">View Simon Game code</a></article>
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <dl>
+    <div><dt>Frontend</dt><dd>HTML5, CSS3, Bootstrap, JavaScript, jQuery, React.js, React Native (Expo)</dd></div>
+    <div><dt>Backend</dt><dd>Java, OOP, Node.js, Express.js, REST APIs</dd></div>
+    <div><dt>Database</dt><dd>SQL, MongoDB, Cloud Firestore</dd></div>
+    <div><dt>Services</dt><dd>Firebase Authentication, Razorpay, Vercel, Render</dd></div>
+    <div><dt>Fundamentals</dt><dd>Operating Systems, Computer Networks</dd></div>
+    <div><dt>Tools</dt><dd>VS Code, Eclipse, Git, GitHub</dd></div>
+  </dl>
+</section>
+
+<section id="education">
+  <h2>Education and certifications</h2>
+  <dl>
+    <div><dt>2022 to 2026</dt><dd>B.Tech Information Technology, K. Ramakrishnan College of Engineering, CGPA 8.7/10</dd></div>
+    <div><dt>2021 to 2022</dt><dd>Higher Secondary, St. Anne's Girls Hr. Sec. School, 82%</dd></div>
+    <div><dt>2019 to 2020</dt><dd>SSLC, St. Anne's Girls Hr. Sec. School, 79%</dd></div>
+    <div><dt>NPTEL</dt><dd>Programming in Java: Core Java, OOP and programming fundamentals</dd></div>
+    <div><dt>LearnTube</dt><dd>Java Assessment Certificate</dd></div>
+  </dl>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p class="mail" id="mail">afraasabina2u@gmail.com</p>
+  <div class="btns"><button class="btn main" id="copy">Copy email</button><a class="btn" href="https://linkedin.com/in/Afraa-M">Message on LinkedIn</a></div>
+</section>
+</div>
+<script>
+document.getElementById('copy').addEventListener('click',function(){
+  var b=this,m=document.getElementById('mail');
+  function select(){var r=document.createRange();r.selectNodeContents(m);var s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Email selected'}
+  try{navigator.clipboard.writeText(m.textContent).then(function(){b.textContent='Copied'},select)}catch(e){select()}
+});
+</script>
+</body>
+</html>
